@@ -28,7 +28,7 @@ def tick():
 ###################################################################################
 
 def contact():
-    mess._show(title='Contact us', message="Please contact us on : 'dileepchows9133@gmai.com' ")
+    mess._show(title='Contact us', message="Please contact us on : 'dileepchows9133@gmail.com' ")
 
 ###################################################################################
 
